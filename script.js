@@ -1,0 +1,1 @@
+document.getElementById('lang').addEventListener('click',()=>{document.documentElement.lang=document.documentElement.lang==='zh-CN'?'en':'zh-CN';document.getElementById('lang').textContent=document.documentElement.lang==='zh-CN'?'EN':'中';});
